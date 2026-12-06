@@ -57,7 +57,7 @@ const getUnlockCountdown = () => {
     Number(parts.second),
     now.getMilliseconds(),
   );
-  const unlockAt = Date.UTC(2026, 11, 6, 15, 20, 0);
+  const unlockAt = Date.UTC(2026, 11, 6, 20, 0, 0);
   return Math.max(0, unlockAt - budapestNow);
 };
 
